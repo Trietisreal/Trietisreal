@@ -5,7 +5,7 @@ I'm a 2nd-year IT Student at Da Nang University of Technology (DUT), passionate 
 - ☁️ **Focus:** Currently diving deep into the AWS ecosystem (AWS Certified Solutions Architect - Associate).
 - 💻 **Tech Stack:** C++, Java, C#, SQL, Bash, Git.
 - 🚀 **Goals:** Building scalable cloud architectures and robust backend services.
-- 📫 **Contact:** [Điền Email hoặc link LinkedIn của mày vào đây]
+- 📫 **Contact:** trietisreal@gmail.com
 
 ### 🛠️ Languages and Tools:
 <p align="left">
@@ -17,5 +17,4 @@ I'm a 2nd-year IT Student at Da Nang University of Technology (DUT), passionate 
   <img src="https://img.shields.io/badge/linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
 </p>
 
-### 📊 GitHub Stats:
-<img src="https://github-readme-stats.vercel.app/api?username=Trietisreal&show_icons=true&theme=radical" alt="Triet's GitHub Stats" />
+
